@@ -58,8 +58,8 @@ Belajar C++ [selesai]
 | Fitur | Fungsi | Contoh Aksi |
 |-------|---------|-------------|
 | **1. Tambah Tugas** | Menambahkan tugas baru ke daftar. Data otomatis disimpan ke file `todo.txt`. | User mengetik “Belajar C++” → tugas baru muncul di daftar. |
-| **2. Lihat Tugas** | Menampilkan semua tugas beserta statusnya (✔ selesai / ✘ belum). | Menunjukkan daftar lengkap tugas yang tersimpan. |
-| **3. Tandai Selesai** | Mengubah status tugas menjadi selesai. | User pilih nomor tugas → status berubah jadi ✔ selesai. |
+| **2. Lihat Tugas** | Menampilkan semua tugas beserta statusnya ( selesai / belum selesai). | Menunjukkan daftar lengkap tugas yang tersimpan. |
+| **3. Tandai Selesai** | Mengubah status tugas menjadi selesai. | User pilih nomor tugas → status berubah jadi  selesai. |
 | **4. Edit Tugas** | Mengubah isi teks tugas tanpa menghapus statusnya. | Misalnya ubah “Belajar C++” jadi “Belajar OOP C++”. |
 | **5. Hapus Tugas** | Menghapus tugas dari daftar dan file. | User pilih nomor tugas → tugas dihapus permanen. |
 | **6. Keluar** | Menutup program dengan aman. Semua perubahan sudah tersimpan otomatis. | Program berhenti tanpa kehilangan data. |
