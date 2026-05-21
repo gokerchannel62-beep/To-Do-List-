@@ -26,6 +26,7 @@ Data tugas disimpan secara **persisten** di file `todo.txt`, sehingga tetap ada 
    ./todo
 
 ##📷 Output
+
 === To-Do List Modern ===
 
 1. Tambah Tugas
